@@ -10,7 +10,9 @@ export async function api(path, method = 'GET', body) {
     body: body && JSON.stringify(body),
   })
   const data = await res.json().catch(() => null)
-  if (!res.ok || !data) throw new Error(data?.error || 'Could not reach the server.')
+  if (!res.ok || !data) {
+    throw new Error(data?.error || `The server part of the site did not answer (/api/${path.split('?')[0]}, error ${res.status}). Check that the api and server folders were deployed.`)
+  }
   return data
 }
 

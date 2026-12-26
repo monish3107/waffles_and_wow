@@ -38,10 +38,12 @@ export const ContentContext = createContext(defaults)
 export const useContent = () => useContext(ContentContext)
 
 // Sections that are switched on and have something to show.
+export const hasReview = (r) => Boolean(r.text?.trim() || r.photos?.some(Boolean))
+
 export function liveSections(c) {
   return c.sections.filter((s) => {
     if (!s.visible) return false
-    if (s.id === 'reviews') return c.reviews.items.some((r) => r.text.trim())
+    if (s.id === 'reviews') return c.reviews.google || c.reviews.items.some(hasReview)
     if (s.id === 'favourites') return c.menu.products.some((p) => p.featured)
     if (s.id === 'brownie') return c.menu.products.some((p) => p.category === c.brownie.category)
     if (s.id === 'gallery') return c.gallery.photos.length > 0

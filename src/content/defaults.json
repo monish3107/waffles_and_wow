@@ -157,7 +157,8 @@
     "subheading": "Reviews from Google.",
     "link": "",
     "linkLabel": "See all reviews on Google",
-    "items": []
+    "items": [],
+    "google": false
   },
   "location": {
     "heading": "Come Visit Us!",

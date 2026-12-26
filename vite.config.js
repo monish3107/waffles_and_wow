@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 import devApi from './server/dev-api.js'
 
 export default defineConfig(({ mode }) => {
-  Object.assign(process.env, loadEnv(mode, process.cwd(), 'ADMIN_'))
+  Object.assign(process.env, loadEnv(mode, process.cwd(), ['ADMIN_', 'GOOGLE_']))
   return { plugins: [react(), tailwindcss(), devApi()] }
 })

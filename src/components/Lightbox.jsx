@@ -18,7 +18,7 @@ export default function Lightbox({ items, index, onClose }) {
   }
   const btn = 'absolute grid size-11 place-items-center rounded-full bg-milk text-dark'
   return (
-    <dialog ref={ref} onClose={onClose} onKeyDown={key} aria-label="Image viewer"
+    <dialog ref={ref} onClose={() => !ref.current?.open && onClose()} onKeyDown={key} aria-label="Image viewer"
       className="m-0 h-dvh max-h-none w-screen max-w-none bg-dark/95 p-0 backdrop:bg-dark">
       <div className="grid size-full place-items-center p-4" onClick={(e) => e.target === e.currentTarget && onClose()}>
         <img src={items[i].src} alt={items[i].alt} className="max-h-[82dvh] max-w-full rounded-xl object-contain" />

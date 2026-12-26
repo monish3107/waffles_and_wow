@@ -10,6 +10,16 @@ export class HttpError extends Error {
   constructor(status, message) { super(message); this.status = status }
 }
 
+export function setupProblems() {
+  if (!onVercel()) return []
+  const password = process.env.ADMIN_PASSWORD || ''
+  return [
+    !password && 'ADMIN_PASSWORD is not set. Add it in Vercel > Settings > Environment Variables, then redeploy.',
+    password && password.length < 10 && 'ADMIN_PASSWORD is shorter than 10 characters. Use a longer one, then redeploy.',
+    !hasBlob() && 'No storage connected, so saving will fail. In Vercel > Storage, create a public Blob store, connect it to this project, then redeploy.',
+  ].filter(Boolean)
+}
+
 function needBlob() {
   if (!hasBlob()) throw new HttpError(500, 'No storage connected. In Vercel, create a public Blob store and connect it to this project, then redeploy.')
 }

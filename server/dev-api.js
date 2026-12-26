@@ -15,7 +15,7 @@ export default function devApi() {
           res.setHeader('Content-Type', `image/${upload[2] === 'jpg' ? 'jpeg' : upload[2]}`)
           return createReadStream(file).pipe(res)
         }
-        const route = /^\/api\/(content|upload|login)$/.exec(pathname)
+        const route = /^\/api\/(content|upload|login|health|google-reviews)$/.exec(pathname)
         if (!route) return next()
         res.status = (code) => { res.statusCode = code; return res }
         res.json = (data) => { res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(data)) }

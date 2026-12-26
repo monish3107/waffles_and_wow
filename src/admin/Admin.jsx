@@ -12,6 +12,12 @@ export default function Admin() {
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
 
+  const [problems, setProblems] = useState([])
+
+  useEffect(() => {
+    api('health').then((d) => setProblems(d.problems || [])).catch((e) => setProblems([e.message]))
+  }, [])
+
   const open = useCallback(async (password) => {
     setBusy(true); setError('')
     try {
@@ -36,6 +42,12 @@ export default function Admin() {
           </label>
           <button className={`${button} w-full bg-neutral-900 text-white`} disabled={busy}>Log in</button>
           <p role="alert" className="text-sm text-red-700">{error}</p>
+          {problems.length > 0 && (
+            <div className="rounded-lg bg-amber-100 p-3 text-sm text-amber-950">
+              <p className="font-bold">Setup needs attention</p>
+              <ul className="mt-1 list-disc space-y-1 pl-4">{problems.map((p) => <li key={p}>{p}</li>)}</ul>
+            </div>
+          )}
         </form>
       </main>
     )
