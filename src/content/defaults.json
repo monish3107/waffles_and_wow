@@ -1,0 +1,515 @@
+{
+  "theme": {
+    "colors": {
+      "choc": "#54200f",
+      "dark": "#351207",
+      "cream": "#fff1d7",
+      "yolk": "#ffd32a",
+      "caramel": "#c87932",
+      "milk": "#fff9ec"
+    },
+    "fonts": {
+      "display": "Baloo 2",
+      "script": "Pacifico",
+      "body": "Poppins"
+    }
+  },
+  "business": {
+    "name": "Waffles & Wow",
+    "address": "Shop No 3, 3, beside Sai Prakash Banquet Hall,\nSona Intp Colony, Tagore Nagar,\nVikhroli East, Mumbai, Maharashtra 400083",
+    "phone": "093221 47118",
+    "hours": "",
+    "instagram": "",
+    "mapEmbedUrl": "",
+    "directionsUrl": ""
+  },
+  "logo": "asset:logo",
+  "sections": [
+    {
+      "id": "hero",
+      "visible": true,
+      "navLabel": "Home"
+    },
+    {
+      "id": "favourites",
+      "visible": true,
+      "navLabel": ""
+    },
+    {
+      "id": "spin",
+      "visible": true,
+      "navLabel": ""
+    },
+    {
+      "id": "menu",
+      "visible": true,
+      "navLabel": "Our Menu"
+    },
+    {
+      "id": "brownie",
+      "visible": true,
+      "navLabel": ""
+    },
+    {
+      "id": "about",
+      "visible": true,
+      "navLabel": "About Us"
+    },
+    {
+      "id": "gallery",
+      "visible": true,
+      "navLabel": "Gallery"
+    },
+    {
+      "id": "game",
+      "visible": true,
+      "navLabel": "Play"
+    },
+    {
+      "id": "reviews",
+      "visible": true,
+      "navLabel": "Reviews"
+    },
+    {
+      "id": "location",
+      "visible": true,
+      "navLabel": "Find Us"
+    }
+  ],
+  "hero": {
+    "heading": "Life is Better with",
+    "highlight": "Waffles!",
+    "subheading": "Crispy Waffles. Rich Toppings. Endless Happiness.",
+    "primaryLabel": "Explore Our Menu",
+    "secondaryLabel": "Find Our Shop",
+    "image": "asset:hero-bowl",
+    "imageAlt": "Waffles & Wow Kitkat Brownie Bowl topped with chocolate sauce and Kit-Kat pieces",
+    "animate": true,
+    "showLogo": true
+  },
+  "favourites": {
+    "heading": "Our Customer Favourites",
+    "subheading": "A little something to make every moment sweeter.",
+    "buttonLabel": "View Full Menu"
+  },
+  "menuSection": {
+    "heading": "Explore Our Menu",
+    "subheading": "Find your next favourite dessert."
+  },
+  "brownie": {
+    "heading": "Meet Your New Dessert Obsession",
+    "subheading": "Rich brownies, creamy toppings and irresistible flavours.",
+    "category": "brownie",
+    "note": "Add ice cream on your brownie for ₹30",
+    "poster": "asset:brownie-poster",
+    "posterLabel": "See the Brownie Bowl poster"
+  },
+  "about": {
+    "kicker": "It’s an experience!",
+    "heading": "A Little About Waffles & Wow",
+    "body": "At Waffles & Wow, every dessert is made to bring a little extra happiness to your day. From crispy waffles and rich chocolate toppings to indulgent brownie bowls and delicious sundaes, there’s always something to make your sweet cravings special.",
+    "image": "asset:brownie-logo-wall",
+    "imageAlt": "A cup of brownie pieces held in front of the Waffles & Wow logo wall"
+  },
+  "gallery": {
+    "heading": "Take a Look at the WOW!",
+    "photos": [
+      {
+        "id": "shop-fruit",
+        "image": "asset:shop-fruit",
+        "alt": "Strawberry dessert cup held in front of the lit Waffles & Wow shopfront",
+        "tall": true
+      },
+      {
+        "id": "icecream-waffwich",
+        "image": "asset:icecream-waffwich",
+        "alt": "Ice-cream waff-wich with green spread and chopped nuts",
+        "tall": false
+      },
+      {
+        "id": "triple-chocolate",
+        "image": "asset:triple-chocolate",
+        "alt": "Popsicle waffle with dark, milk and white chocolate",
+        "tall": false
+      },
+      {
+        "id": "brownie-logo-wall",
+        "image": "asset:brownie-logo-wall",
+        "alt": "Brownie cup in front of the Waffles & Wow logo wall",
+        "tall": true
+      },
+      {
+        "id": "kitkat-bowl",
+        "image": "asset:kitkat-bowl",
+        "alt": "Kitkat Brownie Bowl",
+        "tall": false
+      },
+      {
+        "id": "dino-gems",
+        "image": "asset:dino-gems",
+        "alt": "Popsicle waffle topped with colourful gems",
+        "tall": false
+      }
+    ]
+  },
+  "reviews": {
+    "heading": "What Our Customers Say",
+    "subheading": "Reviews from Google.",
+    "link": "",
+    "linkLabel": "See all reviews on Google",
+    "items": []
+  },
+  "location": {
+    "heading": "Come Visit Us!",
+    "image": "asset:shopfront",
+    "imageAlt": "Lit Waffles & Wow shop sign at night"
+  },
+  "footer": {
+    "tagline": "Life is Better with Waffles!"
+  },
+  "menu": {
+    "categories": [
+      {
+        "id": "classic",
+        "name": "Classic Popsicle Waffle"
+      },
+      {
+        "id": "royal",
+        "name": "Royal Popsicle Waffle"
+      },
+      {
+        "id": "double",
+        "name": "Double Wow Waff-wich"
+      },
+      {
+        "id": "icecream",
+        "name": "Ice-Cream Waff-wich"
+      },
+      {
+        "id": "sundae",
+        "name": "Sundae"
+      },
+      {
+        "id": "fountain",
+        "name": "Fountain Bites"
+      },
+      {
+        "id": "brownie",
+        "name": "Brownie Bowl"
+      }
+    ],
+    "products": [
+      {
+        "id": "classic-triple-chocolate",
+        "category": "classic",
+        "name": "Triple Chocolate",
+        "price": 51,
+        "image": "asset:triple-chocolate",
+        "description": "",
+        "featured": true
+      },
+      {
+        "id": "classic-black-white-delight",
+        "category": "classic",
+        "name": "Black & White Delight",
+        "price": 51,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "classic-chocochip",
+        "category": "classic",
+        "name": "Chocochip",
+        "price": 51,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "classic-rainbow-sprinkles",
+        "category": "classic",
+        "name": "Rainbow Sprinkles",
+        "price": 51,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "classic-dino-gems",
+        "category": "classic",
+        "name": "Dino Gems",
+        "price": 51,
+        "image": "asset:dino-gems",
+        "description": "",
+        "featured": true
+      },
+      {
+        "id": "royal-triple-hunter",
+        "category": "royal",
+        "name": "Triple Hunter",
+        "price": 71,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "royal-kit-kat",
+        "category": "royal",
+        "name": "Kit-Kat",
+        "price": 71,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "royal-ultimate-oreo",
+        "category": "royal",
+        "name": "Ultimate Oreo",
+        "price": 71,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "royal-cookies-cream",
+        "category": "royal",
+        "name": "Cookies & Cream",
+        "price": 71,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "royal-nutella-delight",
+        "category": "royal",
+        "name": "Nutella Delight",
+        "price": 75,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "royal-almond-crunch",
+        "category": "royal",
+        "name": "Almond Crunch",
+        "price": 75,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "royal-nutty-kunafa",
+        "category": "royal",
+        "name": "Nutty Kunafa",
+        "price": 75,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-triple-creme",
+        "category": "double",
+        "name": "Triple Creme",
+        "price": 121,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-chocolate-overload",
+        "category": "double",
+        "name": "Chocolate Overload",
+        "price": 121,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-kit-kat",
+        "category": "double",
+        "name": "Kit-Kat",
+        "price": 131,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-ultimate-oreo",
+        "category": "double",
+        "name": "Ultimate Oreo",
+        "price": 131,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-cookies-cream",
+        "category": "double",
+        "name": "Cookies & Cream",
+        "price": 131,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-nutella-delight",
+        "category": "double",
+        "name": "Nutella Delight",
+        "price": 141,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-almond-crunch",
+        "category": "double",
+        "name": "Almond Crunch",
+        "price": 141,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "double-nutty-kunafa",
+        "category": "double",
+        "name": "Nutty Kunafa",
+        "price": 141,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "icecream-ice-triple-creme",
+        "category": "icecream",
+        "name": "Ice-Triple Creme",
+        "price": 151,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "icecream-ice-chocolate-overload",
+        "category": "icecream",
+        "name": "Ice-Chocolate Overload",
+        "price": 151,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "icecream-ice-kit-kat",
+        "category": "icecream",
+        "name": "Ice-Kit-Kat",
+        "price": 161,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "icecream-ice-ultimate-oreo",
+        "category": "icecream",
+        "name": "Ice-Ultimate Oreo",
+        "price": 161,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "icecream-ice-nutella-delight",
+        "category": "icecream",
+        "name": "Ice-Nutella Delight",
+        "price": 161,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "icecream-ice-almond-crunch",
+        "category": "icecream",
+        "name": "Ice-Almond Crunch",
+        "price": 161,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "sundae-chocolate-wow-sundae",
+        "category": "sundae",
+        "name": "Chocolate Wow Sundae",
+        "price": 111,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "sundae-kit-kat-wow-sundae",
+        "category": "sundae",
+        "name": "Kit-Kat Wow Sundae",
+        "price": 111,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "fountain-chocolate-wow-bites",
+        "category": "fountain",
+        "name": "Chocolate Wow Bites",
+        "price": 121,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "brownie-kitkat-brownie-bowl",
+        "category": "brownie",
+        "name": "Kitkat Brownie Bowl",
+        "price": 121,
+        "image": "asset:kitkat-bowl",
+        "description": "",
+        "featured": true
+      },
+      {
+        "id": "brownie-oreo-brownie-bowl",
+        "category": "brownie",
+        "name": "Oreo Brownie Bowl",
+        "price": 121,
+        "image": "",
+        "description": "",
+        "featured": false
+      },
+      {
+        "id": "brownie-fruit-brownie-bowl",
+        "category": "brownie",
+        "name": "Fruit Brownie Bowl",
+        "price": 121,
+        "image": "asset:fruit-bowl",
+        "description": "",
+        "featured": true
+      }
+    ],
+    "addOns": [
+      {
+        "id": "icecream-addon",
+        "name": "Ice Cream on Brownie",
+        "price": 30
+      }
+    ]
+  },
+  "spin": {
+    "heading": "Can’t decide? Spin the waffle wheel",
+    "subheading": "Let the wheel take the blame.",
+    "buttonLabel": "Spin the wheel",
+    "verdicts": "The wheel has spoken. No arguing.\nExcellent choice. You had nothing to do with it.\nDestiny tastes like chocolate today.\nYour diet starts tomorrow. The wheel said so."
+  },
+  "game": {
+    "heading": "Catch the toppings",
+    "subheading": "Catch the sweet stuff. Dodge the broccoli. It has no business on a waffle.",
+    "buttonLabel": "Start the game"
+  },
+  "fun": {
+    "mascot": true,
+    "sprinkles": true,
+    "lines": "Psst. Tap me again.\nI was crispy before it was cool.\nChocolate is a fruit. It grows on a tree. Don’t check.\nMy diet? I only eat on days ending in “y”.\nTap the big photo. Trust me.\nCan’t pick? Make the wheel do it.\nI’m not saying order the sundae. I’m just staring at it."
+  }
+}

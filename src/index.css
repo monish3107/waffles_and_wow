@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-choc: #54200f;
+  --color-dark: #351207;
+  --color-cream: #fff1d7;
+  --color-yolk: #ffd32a;
+  --color-caramel: #c87932;
+  --color-milk: #fff9ec;
+  --font-display: "Baloo 2", system-ui, sans-serif;
+  --font-script: "Pacifico", cursive;
+  --font-sans: "Poppins", system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream text-choc font-sans antialiased; overflow-x: clip; }
+  section[id] { scroll-margin-top: 4.5rem; }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--color-caramel); outline-offset: 3px; }
+  button { cursor: pointer; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .h2 { @apply text-4xl font-extrabold sm:text-5xl; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 font-semibold transition-transform hover:-translate-y-0.5 active:translate-y-0 active:scale-95; }
+  .btn-yolk { @apply bg-yolk text-dark; }
+  .btn-choc { @apply bg-choc text-milk; }
+  .btn-line { @apply border-2 border-current; }
+  .tag { @apply inline-block rounded-full bg-yolk px-3 py-0.5 font-bold text-dark tabular-nums; }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+}
+
+@media (hover: hover) {
+  .wiggle:hover { animation: wiggle 0.45s ease-in-out; }
+}
+@keyframes wiggle { 25% { rotate: -1.6deg; } 55% { rotate: 1.4deg; } 80% { rotate: -0.6deg; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
